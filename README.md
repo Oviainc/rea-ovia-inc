@@ -1,4 +1,4 @@
-> **Ovia Inc fork** — We maintain this fork of [morluto/rea](https://github.com/morluto/rea), which reverse engineers anything with agents, from app behaviour down to native binaries. **Story:** understanding how a system actually behaves — not how the brochure says it behaves — is the habit behind our build reviews and our security work. An agent-driven reverse-engineering tool is the sharp end of that habit, and we evaluate it carefully, for defence and diagnosis. Upstream credit: morluto. License: MIT (see LICENSE). The upstream project is documented below.
+> **Ovia Inc fork**, We maintain this fork of [morluto/rea](https://github.com/morluto/rea), which reverse engineers anything with agents, from app behaviour down to native binaries. **Story:** understanding how a system actually behaves, not how the brochure says it behaves, is the habit behind our build reviews and our security work. An agent-driven reverse-engineering tool is the sharp end of that habit, and we evaluate it carefully, for defence and diagnosis. Upstream credit: morluto. License: MIT (see LICENSE). The upstream project is documented below.
 
 ---
 
